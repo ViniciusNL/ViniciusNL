@@ -8,9 +8,9 @@
 
 ## Sobre mim
 
-- 🎓 Bacharel em Física (Física de Materiais) pela Universidade de Pernambuco (UPE);
+- 🎓 Bacharel em Física pela Universidade de Pernambuco (UPE);
 - 📚 Mestrando em Engenharia de Sistemas pela Universidade de Pernambuco (UPE);
-- 💻 Pesquisas em física, machine learning e computação quântica;
+- 💻 Pesquisas em Física, Machine Learning e Computação Quântica;
 - 🌍 Interessado em desafios que unem ciência, tecnologia e inovação.
 
 ---
