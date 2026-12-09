@@ -1,7 +1,7 @@
 # Olá, eu sou Vinícius Leal!
 
 <p align="left">
-  Físico, cientista de dados e pesquisador. Bacharel em Física (Física de Materiais) pela Universidade de Pernambuco (UPE). Mestrando em Física pela Universidade Federal de Pernambuco (UFPE). Pesquisa em física teórica e computacional. Membro internacional da American Physical Society (APS). Cofundador da startup Particle Play na área de saúde e tecnologia (health tech). Fundador do grupo de pesquisa em computação quântica Q-Trust AI.
+  Físico, Cientista de Dados, Desenvolvedor Pleno e Cientista Pesquisador. Bacharel em Física pela Universidade de Pernambuco (UPE). Mestrando em Engenharia de Sistemas (PPGES/UPE). Pesquisas em física teórica e computacional, machine learning e computação quântica. Cofundador da startup Particle Play na área de saúde e tecnologia. Fundador do grupo de pesquisa em computação quântica Q-Trust AI..
 </p>
 
 ---
@@ -9,8 +9,8 @@
 ## Sobre mim
 
 - 🎓 Bacharel em Física (Física de Materiais) pela Universidade de Pernambuco (UPE);
-- 📚 Mestrando em Física pela Universidade Federal de Pernambuco (UFPE);
-- 💻 Pesquisa em física teórica e computacional em redes complexas;
+- 📚 Mestrando em Engenharia de Sistemas pela Universidade de Pernambuco (UPE);
+- 💻 Pesquisas em física, machine learning e computação quântica;
 - 🌍 Interessado em desafios que unem ciência, tecnologia e inovação.
 
 ---
